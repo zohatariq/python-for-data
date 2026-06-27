@@ -1,1 +1,2 @@
 # python-for-data
+The initial exploration and cleaning of the Titanic dataset provided important factors that influenced passenger survival. By first working on the dataset—removing redundant columns and handling missing values in age and embarked, we established a clean foundation for analysis. The visualizations revealed clear, historically accurate patterns regarding gender, age, and socioeconomic status, demonstrating how these variables heavily dictated a passenger's chances of surviving the disaster.
